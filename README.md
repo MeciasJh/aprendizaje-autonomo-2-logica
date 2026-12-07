@@ -5,4 +5,4 @@
 * **Código Python:** Ver carpeta `codigo_python`
 
 ## Videos
-* **Video 1 y 2 
+  Video 1 y 2 
